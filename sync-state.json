@@ -25,7 +25,7 @@
       "status": "refreshed"
     }
   ],
-  "content_sha256": "f28e5d4fe1f2a6eb37e0d203520b8f58b60a9d3b0e9c3b25704c628ca02c7f9e",
+  "content_sha256": "b73897284a8c31c94262e46062297b60299792c4046175358bacb88beb9a3872",
   "files": {
     "assets/mirror/document-34e99711826b419e.pdf": "35372337035895612f1d5580e0984029f458996fd35ec51e68ef29e26b505334",
     "assets/mirror/document-7a1b3a7c6b84c5f7.pdf": "7a1b3a7c6b84c5f70568792580c647f30dbab0f11d8758559729b799572fca92",
@@ -84,7 +84,7 @@
     "demos/construction/three.min.js": "9274bbcec8d96168626c732b5d31c775aa8cfb7eaa0599bec0c175908a2c1ce2",
     "demos/construction/tommy.html": "93e223fed2c4df7e9d6f0eb20666d197451b989ef9b9135e38d14eaec9ebcdcb",
     "demos/construction/uscgate.html": "922be4ab804af23786cc646928d043b0e3141fe52b6d1cedd52b447bbf024a04",
-    "index.html": "97937f1b2201ceaaa7133c61d6e67e5fc1cb3efd87bfac741683b3c8f605a1c5",
+    "index.html": "42125bf913847154428130306191a89d358f4b1dd84b0bb8d48b8b25e77b92bd",
     "interactive/autostore/app.js": "c19e94439a5f6b6b6a3b2850532d26a6795e19939bb8a04d8b9e2094bceeceb2",
     "interactive/autostore/dense.html": "7fded9ce829eedcf69a8b4d2d60be6cb0c32dcf31c631b7d7079f2328f520a08",
     "interactive/autostore/explorer.css": "8c7c95abe5c3e4a6d6045bebeae3a9ef7844cc504e46f8d9affa57045979f430",
